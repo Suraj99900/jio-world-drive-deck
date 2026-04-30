@@ -9,7 +9,7 @@ A premium, cinematic, browser-based interactive sales deck for Jio World Drive (
 
 ## Setup Instructions
 1. Clone the repository: `git clone <your-repo-url>`
-2. Navigate to the directory: `cd Presentation-Web`
+2. Navigate to the directory: `cd jio-world-drive-deck`
 3. Install dependencies: `npm install`
 4. Start the development server: `npm run dev`
 5. Build for production: `npm run build`
