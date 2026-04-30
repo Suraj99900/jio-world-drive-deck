@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JWD CONSOLE | The Ultimate Property Deck</title>
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body>
+    <!-- Tech Overlay Layer -->
+    <div class="scanline"></div>
+
+    <!-- Entry Console -->
+    <div id="entry-console">
+        <p class="tagline" style="margin-bottom: 2rem;">System Authorization Required</p>
+        <h1 style="letter-spacing: 1.2em; font-size: 1.8rem; font-weight: 300;">JIO WORLD DRIVE</h1>
+        <div
+            style="width: 300px; height: 1px; background: rgba(255,255,255,0.05); position: relative; margin-top: 2rem;">
+            <div id="loader-bar"
+                style="width: 0; height: 100%; background: var(--color-accent); box-shadow: 0 0 20px var(--color-glow); transition: width 2.5s cubic-bezier(0.65, 0, 0.35, 1);">
+            </div>
+        </div>
+        <button id="launch-btn" class="btn-console"
+            style="display: none; margin-top: 4rem; padding: 1.2rem 3rem;">Access Pitch Deck</button>
+    </div>
+
+    <!-- Console Interface -->
+    <div id="console-interface">
+        <nav class="console-sidebar">
+            <a href="#hero" class="console-nav-item active">INTRO</a>
+            <a href="#vision" class="console-nav-item">VISION</a>
+            <a href="#experience" class="console-nav-item">INTEL</a>
+            <a href="#retail" class="console-nav-item">RETAIL</a>
+            <a href="#dining" class="console-nav-item">LIFE</a>
+            <a href="#entertainment" class="console-nav-item">CINEMA</a>
+            <a href="#culture" class="console-nav-item">ART</a>
+            <a href="#business" class="console-nav-item">DEAL</a>
+
+            <div class="download-pill" id="download-btn">DOWNLOAD FULL PITCH</div>
+        </nav>
+    </div>
+
+    <main id="scroller">
+        <!-- Scene 01: Hero -->
+        <section id="hero">
+            <div class="content-module reveal">
+                <p class="tagline">Anything But A Mall</p>
+                <h2>Elevated<br>Lifestyle.</h2>
+                <p class="description">A 17.5-acre open-air experiential urban space in BKC, Mumbai. Developed by
+                    Reliance Retail as a destination for culture, lifestyle, and community.</p>
+                <div class="data-hub">
+                    <div class="data-widget">
+                        <p class="data-label">Scale</p>
+                        <p class="data-value">17.5 Acres</p>
+                    </div>
+                    <div class="data-widget">
+                        <p class="data-label">Concept</p>
+                        <p class="data-value">Open-Air Hub</p>
+                    </div>
+                </div>
+            </div>
+            <div class="console-grid">
+                <div class="grid-tile"><img src="/src/assets/1.jpg" alt="Arrival 1"></div>
+                <div class="grid-tile"><img src="/src/assets/2.jpg" alt="Arrival 2"></div>
+                <div class="grid-tile"><img src="/src/assets/3.jpg" alt="Arrival 3"></div>
+                <div class="grid-tile"><img src="/src/assets/hero.png" alt="Arrival Hero"></div>
+            </div>
+        </section>
+
+        <!-- Scene 02: Vision -->
+        <section id="vision">
+            <div class="content-module reveal">
+                <p class="tagline">Architecture & Concept</p>
+                <h2>The Nuage<br>Façade</h2>
+                <p class="description">Designed by Ross Bonthorne & Andy Lampard. A unique floating cloud-like structure
+                    that blends nature, lighting, and high-end materials.</p>
+                <div class="data-hub">
+                    <div class="data-widget">
+                        <p class="data-label">Architect</p>
+                        <p class="data-value">Ross Bonthorne</p>
+                    </div>
+                    <div class="data-widget">
+                        <p class="data-label">Design</p>
+                        <p class="data-value">European High-St</p>
+                    </div>
+                </div>
+            </div>
+            <div class="console-grid">
+                <div class="grid-tile"><img src="/src/assets/4.jpg" alt="Vision 1"></div>
+                <div class="grid-tile"><img src="/src/assets/5.jpg" alt="Vision 2"></div>
+                <div class="grid-tile"><img src="/src/assets/6.jpg" alt="Vision 3"></div>
+                <div class="grid-tile"><img src="/src/assets/7.jpg" alt="Vision 4"></div>
+            </div>
+        </section>
+
+        <!-- Scene 03: Intel -->
+        <section id="experience">
+            <div class="content-module reveal">
+                <p class="tagline">Location & Connectivity</p>
+                <h2>Financial<br>Heartbeat</h2>
+                <p class="description">Strategically located in BKC. 30 minutes from the airport with direct walking
+                    access to Mumbai's newest Metro hubs.</p>
+                <div class="data-hub">
+                    <div class="data-widget">
+                        <p class="data-label">Airport</p>
+                        <p class="data-value">~30 Mins</p>
+                    </div>
+                    <div class="data-widget">
+                        <p class="data-label">Audience</p>
+                        <p class="data-value">Corporate Elite</p>
+                    </div>
+                </div>
+            </div>
+            <div class="console-grid">
+                <div class="grid-tile"><img src="/src/assets/8.jpg" alt="Intel 1"></div>
+                <div class="grid-tile"><img src="/src/assets/9.jpg" alt="Intel 2"></div>
+                <div class="grid-tile"><img src="/src/assets/10.jpg" alt="Intel 3"></div>
+                <div class="grid-tile"><img src="/src/assets/11.jpg" alt="Intel 4"></div>
+            </div>
+        </section>
+
+        <!-- Scene 04: Retail -->
+        <section id="retail">
+            <div class="content-module reveal">
+                <p class="tagline">Brands & Flagships</p>
+                <h2>The<br>Collection</h2>
+                <p class="description">Home to India's first Apple BKC flagship and the global-first Hamleys Play
+                    concept. A curated destination for luxury and innovation.</p>
+                <div class="data-hub">
+                    <div class="data-widget">
+                        <p class="data-label">Anchor</p>
+                        <p class="data-value">Apple Flagship</p>
+                    </div>
+                    <div class="data-widget">
+                        <p class="data-label">Unique</p>
+                        <p class="data-value">Pop-Up Concepts</p>
+                    </div>
+                </div>
+            </div>
+            <div class="console-grid">
+                <div class="grid-tile"><img src="/src/assets/12.jpg" alt="Retail 1"></div>
+                <div class="grid-tile"><img src="/src/assets/13.jpg" alt="Retail 2"></div>
+                <div class="grid-tile"><img src="/src/assets/25.jpg" alt="Retail 3"></div>
+                <div class="grid-tile"><img src="/src/assets/27.jpg" alt="Retail 4"></div>
+            </div>
+        </section>
+
+        <!-- Scene 05: Life -->
+        <section id="dining">
+            <div class="content-module reveal">
+                <p class="tagline">Lifestyle & Nightlife</p>
+                <h2>Culinary<br>Artistry</h2>
+                <p class="description">Featuring the "Nine Dine" concept and Mumbai's most progressive pet-friendly
+                    culture via the Wagtail crèche and spa.</p>
+                <div class="data-hub">
+                    <div class="data-widget">
+                        <p class="data-label">F&B</p>
+                        <p class="data-value">Nine Dine</p>
+                    </div>
+                    <div class="data-widget">
+                        <p class="data-label">Wellness</p>
+                        <p class="data-value">Pet Crèche & Spa</p>
+                    </div>
+                </div>
+            </div>
+            <div class="console-grid">
+                <div class="grid-tile"><img src="/src/assets/16.jpg" alt="Life 1"></div>
+                <div class="grid-tile"><img src="/src/assets/17.jpg" alt="Life 2"></div>
+                <div class="grid-tile"><img src="/src/assets/18.jpg" alt="Life 3"></div>
+                <div class="grid-tile"><img src="/src/assets/19.jpg" alt="Life 4"></div>
+            </div>
+        </section>
+
+        <!-- Scene 06: Cinema -->
+        <section id="entertainment">
+            <div class="content-module reveal">
+                <p class="tagline">Theatre & Cinema</p>
+                <h2>Rooftop<br>Drive-In</h2>
+                <p class="description">A cinematic legacy reborn. Mumbai's only rooftop drive-in cinema, paired with the
+                    ultra-luxury Maison PVR experience.</p>
+                <div class="data-hub">
+                    <div class="data-widget">
+                        <p class="data-label">Theater</p>
+                        <p class="data-value">Drive-In Rooftop</p>
+                    </div>
+                    <div class="data-widget">
+                        <p class="data-label">Private</p>
+                        <p class="data-value">Maison PVR</p>
+                    </div>
+                </div>
+            </div>
+            <div class="console-grid">
+                <div class="grid-tile"><img src="/src/assets/24.jpg" alt="Cinema 1"></div>
+                <div class="grid-tile"><img src="/src/assets/22.jpg" alt="Cinema 2"></div>
+                <div class="grid-tile"><img src="/src/assets/23.jpg" alt="Cinema 3"></div>
+                <div class="grid-tile"><img src="/src/assets/21.jpg" alt="Cinema 4"></div>
+            </div>
+        </section>
+
+        <!-- Scene 07: Art -->
+        <section id="culture">
+            <div class="content-module reveal">
+                <p class="tagline">Art & Community</p>
+                <h2>Urban<br>Culture</h2>
+                <p class="description">Hosting one of India's most diverse public art collections. A cultural hub where
+                    art is part of the everyday shopping experience.</p>
+                <div class="data-hub">
+                    <div class="data-widget">
+                        <p class="data-label">Gallery</p>
+                        <p class="data-value">Public Art</p>
+                    </div>
+                    <div class="data-widget">
+                        <p class="data-label">Hub</p>
+                        <p class="data-value">Community Events</p>
+                    </div>
+                </div>
+            </div>
+            <div class="console-grid">
+                <div class="grid-tile"><img src="/src/assets/14.jpg" alt="Art 1"></div>
+                <div class="grid-tile"><img src="/src/assets/21.jpg" alt="Art 2"></div>
+                <div class="grid-tile"><img src="/src/assets/15.jpg" alt="Art 3"></div>
+                <div class="grid-tile"><img src="/src/assets/1.jpg" alt="Art 4"></div>
+            </div>
+        </section>
+
+        <!-- Scene 08: Deal -->
+        <section id="business">
+            <div class="content-module reveal">
+                <p class="tagline">Leasing & Partnership</p>
+                <h2>Secure Your<br>Legacy.</h2>
+                <p class="description">Join the elite ranks in Mumbai's top financial hub. A multi-purpose platform for
+                    global retail and iconic brand activations.</p>
+                <div class="data-hub">
+                    <div class="data-widget">
+                        <p class="data-label">Traffic</p>
+                        <p class="data-value">Ultra-HNI Only</p>
+                    </div>
+                    <div class="data-widget">
+                        <p class="data-label">Status</p>
+                        <p class="data-value">Top Business Hub</p>
+                    </div>
+                </div>
+                <a href="mailto:leasing@jioworlddrive.com" class="btn-console" style="margin-top: 3rem;">Request
+                    Proposal</a>
+            </div>
+            <div class="console-grid">
+                <div class="grid-tile"><img src="/src/assets/4.jpg" alt="Business 1"></div>
+                <div class="grid-tile"><img src="/src/assets/5.jpg" alt="Business 2"></div>
+                <div class="grid-tile"><img src="/src/assets/6.jpg" alt="Business 3"></div>
+                <div class="grid-tile"><img src="/src/assets/2.jpg" alt="Business 4"></div>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
